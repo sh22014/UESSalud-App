@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Internet para Firebase y Maps; estado de red para saber si hay conexión -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+        android:theme="@style/Theme.UESSalud"
+        tools:targetApi="31">
+
+        <!-- API key de Google Maps  -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyB1x2y3z4...tu_clave_completa" />
+        <!-- Punto 1: el Splash es la actividad de inicio -->
+        <activity
+            android:name=".ui.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ui.LoginActivity" />
+        <activity android:name=".ui.RegistroActivity" />
+        <activity android:name=".ui.HomeActivity" />
+        <activity android:name=".ui.CitaFormActivity" />
+        <activity android:name=".ui.PerfilActivity" />
+        <activity android:name=".ui.MapaActivity" />
+        <activity android:name=".ui.ConsultaActivity" />
+        <activity android:name=".ui.ExpedienteActivity" />
+        <activity android:name=".ui.AdminMedicosActivity" />
+    </application>
+</manifest>

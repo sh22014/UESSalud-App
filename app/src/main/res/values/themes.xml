@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tema de UES Salud: colores rojos de la UES -->
+    <style name="Base.Theme.UESSalud" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Color principal: botones, enlaces, bordes de campos activos -->
+        <item name="colorPrimary">#B71C1C</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#FFCDD2</item>
+        <item name="colorOnPrimaryContainer">#5F0000</item>
+
+        <!-- Color secundario: Chip "Recordarme" activado -->
+        <item name="colorSecondary">#B71C1C</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#FFCDD2</item>
+        <item name="colorOnSecondaryContainer">#5F0000</item>
+
+        <!-- Botón flotante "+" del Home -->
+        <item name="colorTertiary">#B71C1C</item>
+        <item name="colorTertiaryContainer">#FFCDD2</item>
+        <item name="colorOnTertiaryContainer">#5F0000</item>
+    </style>
+
+    <style name="Theme.UESSalud" parent="Base.Theme.UESSalud" />
+</resources>

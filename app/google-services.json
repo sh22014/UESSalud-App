@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "506929770113",
+    "project_id": "ues-salud",
+    "storage_bucket": "ues-salud.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:506929770113:android:f3ca8ee94cefd0810b2780",
+        "android_client_info": {
+          "package_name": "sv.ues.uessalud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeB3wosT79tgAlny4MvuaXjcQAz0OIzhY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

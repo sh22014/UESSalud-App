@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Menú del Home: algunas opciones solo se muestran según el rol -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_sincronizar"
+        android:title="Sincronizar ahora"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_expediente"
+        android:title="Mi expediente"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_medicos"
+        android:title="Gestionar médicos"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_perfil"
+        android:title="Perfil"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_mapa"
+        android:title="Ubicación de la clínica"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_cerrar_sesion"
+        android:title="Cerrar sesión"
+        app:showAsAction="never" />
+</menu>
